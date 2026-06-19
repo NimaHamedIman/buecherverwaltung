@@ -1,0 +1,16 @@
+# SQLite Datenbank — nicht ins Repository
+database.sqlite
+
+# Video-Datei — zu groß für GitHub
+library.mp4
+
+# PHP Cache
+*.cache
+
+# Editor
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
